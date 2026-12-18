@@ -112,7 +112,7 @@ const Contact = () => {
                                         </div>
                                         <div className="tp-contact-info-text">
                                             <h4 className="tp-contact-info-title mb-15">Email</h4>
-                                            <a href="mailto:info@themepure.com">brinovacleaning@gmail.com</a>
+                                            <a href="mailto:brinovacleaning@gmail.com">brinovacleaning@gmail.com</a>
                                         </div>
                                     </div>
                                 </div>
