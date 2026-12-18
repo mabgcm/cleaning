@@ -15,6 +15,43 @@ const inter = Raleway({ subsets: ['latin'] })
 export const metadata = {
   title: 'Brinova Home Cleaning Service',
   description: 'House Cleaning Service in Toronto',
+  // De-indexing: this site must NOT appear in search engines or AI search.
+  // Applies to every page, because this is the root layout.
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: {
+      index: false,
+      follow: false,
+      noimageindex: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'none',
+      'max-snippet': -1,
+    },
+  },
+  other: {
+    robots: 'noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate',
+    googlebot: 'noindex, nofollow, noarchive, nosnippet, noimageindex',
+    bingbot: 'noindex, nofollow, noarchive, nosnippet, noimageindex',
+    slurp: 'noindex, nofollow, noarchive, nosnippet',
+    duckduckbot: 'noindex, nofollow, noarchive, nosnippet',
+    baiduspider: 'noindex, nofollow, noarchive, nosnippet',
+    yandex: 'noindex, nofollow, noarchive, nosnippet',
+    gptbot: 'noindex, nofollow',
+    'chatgpt-user': 'noindex, nofollow',
+    'oai-searchbot': 'noindex, nofollow',
+    claudebot: 'noindex, nofollow',
+    'claude-user': 'noindex, nofollow',
+    'anthropic-ai': 'noindex, nofollow',
+    'google-extended': 'noindex, nofollow',
+    ccbot: 'noindex, nofollow',
+    perplexitybot: 'noindex, nofollow',
+    'perplexity-user': 'noindex, nofollow',
+    'applebot-extended': 'noindex, nofollow',
+    'meta-externalagent': 'noindex, nofollow',
+    'meta-externalfetcher': 'noindex, nofollow',
+  },
 }
 
 export default function RootLayout({ children }) {

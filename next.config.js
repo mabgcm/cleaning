@@ -2,6 +2,15 @@ module.exports = {
     async headers() {
         return [
             {
+                // De-indexing: tell every search / AI crawler that honours
+                // X-Robots-Tag not to index or follow ANY URL on this site,
+                // including PDFs and images that cannot carry a meta tag.
+                source: "/:path*",
+                headers: [
+                    { key: "X-Robots-Tag", value: "noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate" },
+                ]
+            },
+            {
                 // matching all API routes
                 source: "/api/:path*",
                 headers: [
